@@ -122,6 +122,7 @@
       t.append("tspan").attr("class", "strong").text(`${fmt(d20.value)} (${pct(d20.value / d19.value - 1)})`);
       t.append("tspan").attr("x", ax).attr("dy", "1.3em").text("Coincides with COVID-19");
       t.append("tspan").attr("x", ax).attr("dy", "1.3em").text("restrictions");
+
       // on narrow screens, slide it left just enough so it isn't cut off at the right edge
       const half = t.node().getBBox().width / 2;
       const tx = Math.min(ax, iw + margin.right - half - 2);
@@ -181,6 +182,7 @@
       g.append("circle").attr("class", "dot").attr("cx", ax).attr("cy", ay).attr("r", 4);
       g.append("line").attr("class", "annot-line")
         .attr("x1", ax).attr("y1", ay + 7).attr("x2", ax).attr("y2", ay + 20);
+
       // label centred under the April 2020 point
       const t = g.append("text").attr("class", "annot-text").attr("text-anchor", "middle")
         .attr("x", ax).attr("y", ay + 34);
@@ -194,6 +196,7 @@
       }
       t.append("tspan").attr("x", ax).attr("dy", "1.3em").text("Coincides with the first");
       t.append("tspan").attr("x", ax).attr("dy", "1.3em").text("COVID-19 restrictions.");
+      
       // keep it inside the chart on narrow screens
       const half = t.node().getBBox().width / 2;
       const tx = Math.max(half - margin.left + 2, Math.min(ax, iw + margin.right - half - 2));
