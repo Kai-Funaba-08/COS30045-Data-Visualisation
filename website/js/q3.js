@@ -1,4 +1,4 @@
-/* Q3: How do states and territories compare once population is taken into account?
+/* Q3: How do states and territories compare when population is taken into account?
    Choropleth map of hospitalisations per 100,000 people, with a year slider,
    plus a ranked bar list so exact values are easy to compare.
    Data: data/state_annual.csv (year, state, hospitalisations, population, rate_per_100k)
