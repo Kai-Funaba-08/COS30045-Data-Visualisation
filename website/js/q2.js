@@ -126,7 +126,7 @@
       .attr("x", -8).attr("y", d => y(d.group) + y.bandwidth() / 2).attr("dy", "0.35em").attr("text-anchor", "end")
       .text(d => d.group);
     g.selectAll(".val-label").data(data).join("text").attr("class", "val-label")
-      // small falls: put the label on the right of the zero line so it doesn't hit the age label
+   
       .attr("x", d => d.change >= 0 ? x(d.change) + 6 : x(0) + 6)
       .attr("text-anchor", "start")
       .attr("y", d => y(d.group) + y.bandwidth() / 2).attr("dy", "0.35em")
