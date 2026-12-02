@@ -1,4 +1,4 @@
-/* Q2: How do males and females compare, and how did each change in 2020?
+/* Q2: How do age and sex affect who ends up in hospital, and how did males and females change in 2020?
    (a) Grouped bars: females and males side by side for each year.
        Toggle between counts and % change on the previous year.
    (b) Age as a secondary view: % change 2011 to 2021 by age group.
