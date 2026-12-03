@@ -394,3 +394,18 @@ h1 { font-size: clamp(30px, 5vw, 44px); line-height: 1.15; margin: 0 0 12px; }
 .table-view td:first-child, .table-view th:first-child { white-space: nowrap; position: sticky; left: 0; background: var(--card); }
 .table-view table { font-size: 13px; }
 .table-view th { white-space: nowrap; }
+
+/* ===== Dark theme (phone or computer in dark mode) ===== */
+:root {
+  --seg-2-ink: #ffffff;        /* text on the middle donut colour */
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #141413;             /* replaces the "always white" background */
+    --seg-2-ink: #0b0b0b;
+  }
+  .btn-start { color: #0b0b0b; }
+  .tooltip { box-shadow: 0 4px 16px rgba(0,0,0,.5); }
+}
+.seg-label.on-2 { fill: var(--seg-2-ink); }
+
